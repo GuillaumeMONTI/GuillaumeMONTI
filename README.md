@@ -35,7 +35,7 @@ The objective is not to generate a layout that merely passes DRC and LVS, but to
 
 ### Current achievements — two-stage OTA
 
-- **Electrical design:** ideal architecture and transistor-level implementation completed, including 45 PVT conditions and 2,700 Monte Carlo simulations. The [technical report](https://guillaumemonti.github.io/project_2stage_OTA/report/report_project_2stage_OTA.pdf) documents the characterized schematic baseline.
+- **Electrical design:** ideal architecture and transistor-level implementation completed, including 45 PVT conditions and 2,700 Monte Carlo simulations. The [technical report (R2 rev2)](https://guillaumemonti.github.io/project_2stage_OTA/release/ota08-c3/report/OTA08-C3_editorial-r2-rev2.pdf) documents the design and extracted verification.
 - **Physical implementation:** initial OTA layout generated and verified with DRC/LVS during local development; its floorplan was subsequently rejected following human review.
 - **Constraint-driven floorplanning:** alternative matrix geometries, compactness, free/maximum/fixed IP dimensions, shared wells, guard rings and peripheral MOS dummies explored.
 - **Matching intent:** an initial Xschem annotation and machine-readable constraint workflow qualified on an OTA copy, including netlist-equivalence checks and advisory topology recognition.
@@ -43,7 +43,7 @@ The objective is not to generate a layout that merely passes DRC and LVS, but to
 - **Routing and reliability methodology:** internal M1/M2 routing, dedicated upper-metal supply distribution, capacitor keep-outs and analytical conductor sizing; independent constraint checks under development.
 - **Engineering documentation:** a decision log, equation register and reference library established to capture the rationale, assumptions and evidence behind design choices.
 
-The latest physical-design work is still in local development. The published report currently covers schematic-level results; the optimized layout, full integrated verification, distributed RC extraction and post-layout electrical characterization are not yet complete.
+OTA08-C3 covers transistor-level design, matching-aware layout and extracted post-layout verification across PVT and Monte Carlo variations. Released for public engineering review; physical release remains on hold pending two supplemental MIM DRC findings.
 
 ### Further development
 
@@ -59,7 +59,7 @@ My portfolio is progressively built from device-level characterization toward co
 | Project | Topic | Status |
 |---|---|---|
 | [`project_carac_sky130A`](https://github.com/GuillaumeMONTI/project_carac_sky130A) | SKY130 device characterization & modeling | ✅ Completed |
-| [`project_2stage_OTA`](https://github.com/GuillaumeMONTI/project_2stage_OTA) | Two-stage OTA: ideal model → transistor design → AI-assisted layout → post-layout characterization | 🔧 In progress — physical implementation |
+| [`project_2stage_OTA`](https://github.com/GuillaumeMONTI/project_2stage_OTA) | Two-stage OTA: ideal model → transistor design → AI-assisted layout → post-layout characterization | 🔧 Electrical verification documented; physical release on hold. |
 | `project_DAC` | DAC architectures, resistor matching arrays & electrical–physical segmentation optimization | 📌 Planned |
 | `project_ADC` | ADC architectures, ideal models & transistor implementation | 📌 Planned |
 | `project_open_CIS` | CMOS Image Sensor analog signal chain & hierarchical IP integration | 📌 Planned |
